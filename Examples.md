@@ -1,5 +1,3 @@
-#Examples#
-
 This page shows how to use the msgparser library to access to content of a .msg file.
 
 For parsing the .msg file, a `MsgParser` object must be created. This parser can process .msg files stored in a file or coming from an `InputStream`.
