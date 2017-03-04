@@ -1,14 +1,13 @@
-[Why msgparser when there is POIFS anyway?](#1-why-msgparser-when-there-is-poifs-anyway)
-1. Why msgparser when there is POIFS anyway?
-2. Can I modify .msg files?
-3. Why storing all attachments in memory?
-4. Can I access an attached .msg file as a byte array?
-5. There is "room for improvement". Can I help?
-6. I need more information. Where to get it?
-7. What's the quality of the code?
-8. Which Java versions are supported?
-9. Is it possible to access compressed RTF bodies?
-10. Is there any other alternative library?
+1. [Why msgparser when there is POIFS anyway?](#1-why-msgparser-when-there-is-poifs-anyway)
+2. [Can I modify .msg files?](#2-can-i-modify-msg-files)
+3. [Why storing all attachments in memory?](#3-why-storing-all-attachments-in-memory)
+4. [Can I access an attached .msg file as a byte array?](#4-can-i-access-an-attached-msg-file-as-a-byte-array)
+5. [There is "room for improvement". Can I help?](#5-there-is-room-for-improvement-can-i-help)
+6. [I need more information. Where to get it?](#6-i-need-more-information-where-to-get-it)
+7. [What's the quality of the code?](#7-whats-the-quality-of-the-code)
+8. [Which Java versions are supported?](#8-which-java-versions-are-supported)
+9. [Is it possible to access compressed RTF bodies?](#9-is-it-possible-to-access-compressed-rtf-bodies)
+10. [Is there any other alternative library?](#10-is-there-any-other-alternative-library)
 
 ### 1: Why msgparser when there is POIFS anyway?
 Apache POI - POIFS is a library for parsing the OLE 2 Compound Document format. As such a file, an .msg file contains internally something like a filesystem with folders and documents. msgparser provides the functionality to retrieve the most important information from these directories and documents. See fileformat.info for information about the internal structure of an .msg file.
