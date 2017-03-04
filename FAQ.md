@@ -1,4 +1,4 @@
-[Why msgparser when there is POIFS anyway?](#Why msgparser when there is POIFS anyway?)
+[Why msgparser when there is POIFS anyway?](#1-why-msgparser-when-there-is-poifs-anyway)
 1. Why msgparser when there is POIFS anyway?
 2. Can I modify .msg files?
 3. Why storing all attachments in memory?
